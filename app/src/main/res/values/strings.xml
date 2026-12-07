@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Winter Home</string>
+    <string name="all_apps">All apps</string>
+    <string name="empty_home">Open All apps and long-press an app to add it here.</string>
+    <string name="menu_add_home">Add to Home</string>
+    <string name="menu_remove">Remove from Home</string>
+    <string name="menu_move_earlier">Move earlier</string>
+    <string name="menu_move_later">Move later</string>
+    <string name="menu_app_info">App info</string>
+    <string name="toast_added">Added to Home</string>
+    <string name="toast_already_on_home">Already on Home</string>
+    <string name="toast_launch_failed">Couldn\'t open %1$s</string>
+    <string name="toast_app_missing">That app is no longer installed</string>
+    <string name="toast_info_failed">Couldn\'t open app info</string>
+</resources>
